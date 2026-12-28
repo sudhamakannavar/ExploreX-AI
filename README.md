@@ -1,16 +1,18 @@
-# React + Vite
+Image Description
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+The image shows a GitHub repository file editor for a project named ExploreX-AI.
 
-Currently, two official plugins are available:
+- Repository: ExploreX-AI
+- Branch: main
+- Selected file: README.md
+- Editor: GitHub's built-in file editor.
+- Current content: The README file is empty and displays the placeholder text "Enter file contents here".
+- Available actions: Edit, Preview, Cancel changes, and Commit changes.
+- Project files: The left sidebar displays files such as App.jsx, App.css, app.js, main.jsx, index.html, package.json, and requirements.txt.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Short Description
 
-## React Compiler
+This screenshot shows the README.md editing page of the ExploreX-AI GitHub repository, where you can write project documentation, describe its features, explain installation steps, and provide instructions for running the application.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Purpose: To create and update the project's README documentation before committing the changes to the main branch.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
