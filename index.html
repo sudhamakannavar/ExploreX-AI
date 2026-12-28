@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ExploreX AI - Smart Travel Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <span class="logo-icon">✈</span>
+        ExploreX <span>AI</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#chat">AI Assistant</a>
+        <a href="#features">Features</a>
+    </nav>
+
+    <button class="theme-button" id="themeButton">
+        ◐ Theme
+    </button>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="tagline">
+            ✨ YOUR PERSONAL AI TRAVEL COMPANION
+        </div>
+
+        <h1>
+            Your Next Adventure
+            <span>Starts Here.</span>
+        </h1>
+
+        <p>
+            Discover amazing destinations, plan affordable trips,
+            explore hidden gems and travel smarter with ExploreX AI.
+        </p>
+
+        <a href="#chat" class="primary-button">
+            Start Exploring →
+        </a>
+
+    </div>
+
+    <div class="hero-card">
+        <div class="hero-card-icon">🌍</div>
+        <h3>Explore the World</h3>
+        <p>Your journey. Your budget. Your adventure.</p>
+    </div>
+
+</section>
+
+
+<section class="features" id="features">
+
+    <h2>Everything You Need to Travel Better</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <span>🗺️</span>
+            <h3>Smart Trip Planner</h3>
+            <p>Create personalized travel itineraries.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>💎</span>
+            <h3>Hidden Gems</h3>
+            <p>Discover beautiful lesser-known destinations.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>💰</span>
+            <h3>Budget Calculator</h3>
+            <p>Plan affordable trips within your budget.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🌦️</span>
+            <h3>Weather Advice</h3>
+            <p>Prepare for your destination's weather.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🍲</span>
+            <h3>Food Explorer</h3>
+            <p>Discover local dishes and food experiences.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🛡️</span>
+            <h3>Travel Safety</h3>
+            <p>Get useful travel safety information.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="chat-section" id="chat">
+
+    <div class="section-heading">
+        <div class="tagline">MEET YOUR TRAVEL COMPANION</div>
+
+        <h2>Chat with ExploreX AI</h2>
+
+        <p>Tell us where you want to go. We'll help you plan.</p>
+    </div>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <div class="bot-avatar">✈</div>
+
+            <div>
+                <h3>ExploreX AI</h3>
+                <span>● Your AI Travel Assistant</span>
+            </div>
+
+            <button id="clearButton" class="clear-button">
+                Clear
+            </button>
+        </div>
+
+        <div class="suggestions">
+
+            <button class="suggestion">
+                Find places near Vijayapura
+            </button>
+
+            <button class="suggestion">
+                Plan a trip under ₹2,000
+            </button>
+
+            <button class="suggestion">
+                Discover hidden gems in Karnataka
+            </button>
+
+            <button class="suggestion">
+                Suggest famous local food
+            </button>
+
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+
+            <div class="message bot-message">
+                <strong>ExploreX AI ✨</strong>
+
+                Hello! Welcome to ExploreX AI.
+
+                Where would you like your next adventure to begin?
+
+            </div>
+
+        </div>
+
+        <div class="chat-input-area">
+
+            <select id="language">
+                <option>English</option>
+                <option>Hindi</option>
+                <option>Kannada</option>
+                <option>Telugu</option>
+                <option>Tamil</option>
+            </select>
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Ask me anything about travel..."
+            >
+
+            <button id="voiceButton" title="Speak">
+                🎤
+            </button>
+
+            <button id="sendButton">
+                ➤
+            </button>
+
+        </div>
+
+        <div class="chat-footer">
+            ExploreX AI can make mistakes. Verify important travel information.
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h3>ExploreX AI ✈</h3>
+
+    <p>Discover Places. Create Memories. Travel Smarter.</p>
+
+    <p>© 2026 ExploreX AI. All rights reserved.</p>
+</footer>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
